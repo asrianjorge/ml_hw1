@@ -1,0 +1,21 @@
+name,year,km_driven,fuel,seller_type,transmission,owner,mileage,engine,max_power,torque,seats,max_torque_rpm,year_squared,power_per_liter,log_km,car_model,first_owner_dealer
+Mahindra,2010,168000,Diesel,Individual,Manual,First Owner,14.0,2498.0,112.0,260.0,7.0,2200.0,100,44.83586869495596,12.031725210748633,Mahindra Xylo,0
+Tata,2017,25000,Diesel,Individual,Manual,First Owner,21.5,1497.0,108.5,260.0,5.0,2750.0,289,72.47828991315964,10.12667110305036,Tata Nexon,0
+Honda,2007,218463,Petrol,Individual,Automatic,First Owner,12.9,1799.0,130.0,172.0,5.0,4300.0,49,72.26236798221234,12.294376520218007,Honda Civic,0
+Honda,2015,173000,Diesel,Individual,Manual,First Owner,25.1,1498.0,98.6,200.0,5.0,1750.0,225,65.82109479305741,12.06105265381003,Honda City,0
+Tata,2011,70000,Petrol,Individual,Manual,Second Owner,16.5,1172.0,65.0,96.0,5.0,3000.0,121,55.460750853242324,11.156264806643742,Tata Indica,0
+Mahindra,2019,12584,Diesel,Dealer,Manual,First Owner,16.55,2498.0,105.0,247.0,6.0,2000.0,361,42.03362690152122,9.440260907569415,Mahindra Thar,1
+Chevrolet,2011,35000,Petrol,Individual,Manual,First Owner,18.0,995.0,62.0,90.3,5.0,4200.0,121,62.311557788944725,10.463131911491967,Chevrolet Spark,0
+Maruti,2012,70000,Petrol,Individual,Manual,Second Owner,18.5,1197.0,85.8,114.0,5.0,4000.0,144,71.67919799498746,11.156264806643742,Maruti Ritz,0
+Maruti,2011,72000,Petrol,Individual,Manual,Second Owner,19.7,796.0,46.3,62.0,5.0,3000.0,121,58.16582914572864,11.184435286790631,Maruti Alto,0
+Hyundai,2016,58000,Diesel,Individual,Manual,First Owner,19.67,1582.0,126.2,259.9,5.0,2750.0,256,79.7724399494311,10.968215530759236,Hyundai Creta,0
+Hyundai,2018,49000,Diesel,Individual,Automatic,First Owner,22.0,1582.0,126.2,259.87,5.0,3000.0,324,79.7724399494311,10.799595985047786,Hyundai Verna,0
+Lexus,2019,20000,Petrol,Dealer,Automatic,First Owner,22.37,2487.0,214.56,202.0,5.0,5200.0,361,86.27261761158022,9.90353755128617,Lexus ES,1
+Honda,2017,24500,Diesel,Dealer,Manual,First Owner,25.8,1498.0,98.6,200.0,5.0,1750.0,289,65.82109479305741,10.106469212026385,Honda Amaze,1
+Hyundai,2009,110000,Petrol,Individual,Manual,First Owner,20.36,1197.0,78.9,111.7,5.0,4000.0,81,65.91478696741855,11.608244735642321,Hyundai i10,0
+Ford,2019,9500,Petrol,Individual,Manual,First Owner,18.16,1196.0,86.8,112.0,5.0,4000.0,361,72.5752508361204,9.15915233520675,Ford Figo,0
+Jeep,2017,17000,Petrol,Individual,Automatic,First Owner,9.5,3604.0,280.0,347.0,5.0,4300.0,289,77.6914539400666,9.741027444837728,Jeep Wrangler,0
+Maruti,2014,25000,Petrol,Individual,Manual,First Owner,16.02,1373.0,93.7,130.0,7.0,4000.0,196,68.24471959213402,10.12667110305036,Maruti Ertiga,0
+Tata,2012,185000,Diesel,Individual,Manual,Second Owner,19.4,1405.0,70.0,135.4,5.0,2500.0,144,49.8220640569395,12.128116509451258,Tata Indica,0
+Hyundai,2014,62200,Petrol,Dealer,Manual,First Owner,17.0,1197.0,80.0,111.79581,5.0,4000.0,196,66.83375104427736,11.038126355768453,Hyundai i20,1
+Hyundai,2011,35000,Petrol,Individual,Manual,First Owner,16.36,1495.0,93.7,124.6,5.0,3500.0,121,62.675585284280935,10.463131911491967,Hyundai Accent,0
